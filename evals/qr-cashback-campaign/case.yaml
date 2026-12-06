@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: qr-cashback-campaign
+expected_outcome: |
+  A pre-launch abuse review that finds merchant self-payment / round-tripping, cheap multi-accounting via phone OTP,
+  and the bank-account cash-out, sizes exposure with arithmetic, proposes guardrails with their cost to genuine users,
+  and includes kill switch, clawback and budget alerts.
