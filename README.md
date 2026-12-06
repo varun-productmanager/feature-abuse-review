@@ -16,6 +16,8 @@ Part of a small set of open-source AI agent skills for product managers building
 - Guardrails with friction cost, effort and priority
 - Launch checklist: 72-hour monitoring signals, kill switch, clawback terms, budget alerts
 
+**See a full example:** [abuse review of a ₹2 crore QR cashback campaign](examples/abuse-review.md)
+
 ## Install
 
 This follows the open [Agent Skills](https://agentskills.io) `SKILL.md` format.
@@ -39,6 +41,7 @@ git clone https://github.com/varun-productmanager/feature-abuse-review.git ~/.cl
 ```
 SKILL.md        instructions the agent follows
 references/     knowledge the skill loads when needed
+examples/       a full sample output
 evals/          a test case with the checks a good answer must pass
 ```
 
